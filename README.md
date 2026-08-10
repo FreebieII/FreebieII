@@ -33,18 +33,9 @@ Featured:
 <br>
 
 # Coding Stuff
-### Weekly Wakatime Stats
-![Freebie's GitHub stats](https://github-readme-stats.vercel.app/api?username=freebieii&count_private=true&show_icons=true&bg_color=1D223C&title_color=e7c8a2&text_color=fde7c6&icon_color=2596be)
 
-<a href="https://wakatime.com/@Freebie0005">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=Freebie0005&show_icons=true&hide_border=false&bg_color=1D223C&title_color=e7c8a2&text_color=fde7c6&icon_color=2596be">
-</a> 
+[![wakatime](https://wakatime.com/badge/user/29b7e85e-c990-43ba-84d9-e365e6f6b235.svg)](https://wakatime.com/@29b7e85e-c990-43ba-84d9-e365e6f6b235)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=freebieii&bg_color=1D223C&title_color=e7c8a2&text_color=fde7c6&icon_color=2596be)](https://github.com/anuraghazra/github-readme-stats)
-
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Signika&color=%23e7c8a2&size=30&duration=7000&center=true&multiline=true&width=620&height=90&lines=+Hey%2C+Enjoy+my+work?;+Feel+free+to+buy+me+a+coffee!)](https://ebio.gg/@3bie)
- 
  
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O4O3609IG)
 
