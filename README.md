@@ -1,18 +1,10 @@
 
 **https://ebio.gg/@3bie**
 
-# Interests and current projects
-- 🏎 I am a huge fan of Formula 1
-- ⛏ Minecraft is my go-to game when I am bored 
-- 🤖 I enjoy making Discord bots and other random projects, mainly in python.
 - I am currently contributing to [**Reddit TikTok Bot**](https://github.com/elebumm/RedditVideoMakerBot/)
 
-# Big Projects
-- I have several bots that I am maintaining and improving on a weekly basis, I have never had an unhappy customer and I hope to keep it that way! 
-
 Featured:
--🌟 **Ogiroid:** Ogiroid is a Discord bot for aspiring (and inspiring) tech youtuber, Lewis Menelaws. [**https://www.youtube.com/c/CodingwithLewis/**](https://youtu.be/3gjcY_00U1w) { [*Contact Lewis*](mailto:hi@lewismenelaws.com) }
-
+-🌟 **Ogiroid:** Ogiroid is a Discord bot for aspiring (and inspiring) tech youtuber, Lewis Menelaws. [**https://www.youtube.com/c/CodingwithLewis/**](https://youtu.be/3gjcY_00U1w)
 
 
 
