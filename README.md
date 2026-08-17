@@ -16,12 +16,9 @@ Featured:
 [![Github](https://img.shields.io/github/followers/FreebieII?label=Follow&style=social)](https://github.com/FreebieII)
 
 
-# Contact Me
 <img align="right" src="https://lanyard-profile-readme.vercel.app/api/744998591365513227"/> 
 <a href="https://github.com/FreebieII" target="_blank">
 <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" /></a>
-<a href="https://twitter.com/FredzDev" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" /></a>
 <br>
 
 # Coding Stuff
