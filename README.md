@@ -4,7 +4,7 @@
 - I am currently contributing to [**Reddit TikTok Bot**](https://github.com/elebumm/RedditVideoMakerBot/)
 
 Featured:
--🌟 **Ogiroid:** Ogiroid is a Discord bot for aspiring (and inspiring) tech youtuber, Lewis Menelaws. [**https://www.youtube.com/c/CodingwithLewis/**](https://youtu.be/3gjcY_00U1w)
+-🌟 **Ogiroid:** Ogiroid is a Discord bot for tech youtuber, Lewis Menelaws. [**https://www.youtube.com/c/CodingwithLewis/**](https://youtu.be/3gjcY_00U1w)
 
 
 
