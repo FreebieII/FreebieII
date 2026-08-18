@@ -1,6 +1,3 @@
-
-**https://ebio.gg/@3bie**
-
 - I am currently contributing to [**Reddit TikTok Bot**](https://github.com/elebumm/RedditVideoMakerBot/)
 
 Featured:
@@ -15,17 +12,7 @@ Featured:
 ![](https://visitor-badge.laobi.icu/badge?page_id=FreebieII.FreebieII)
 [![Github](https://img.shields.io/github/followers/FreebieII?label=Follow&style=social)](https://github.com/FreebieII)
 
-
-<img align="right" src="https://lanyard-profile-readme.vercel.app/api/744998591365513227"/> 
-<a href="https://github.com/FreebieII" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" /></a>
-<br>
-
-# Coding Stuff
-
 [![wakatime](https://wakatime.com/badge/user/29b7e85e-c990-43ba-84d9-e365e6f6b235.svg)](https://wakatime.com/@29b7e85e-c990-43ba-84d9-e365e6f6b235)
 
- 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/O4O3609IG)
 
 
